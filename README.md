@@ -56,6 +56,44 @@
 
 - `features/20260713-super-brain-bootstrap/`
 
+## 仓库导览
+
+- `AGENTS.md`
+  - 仓库内 AI 的默认行为规则
+- `brain.yaml`
+  - 最小机器配置
+- `index/registry.md`
+  - 全局入口与激活内容导航
+- `spec/`
+  - 核心架构、提炼、治理规则
+- `templates/`
+  - 提炼和沉淀模板
+- `memory/`
+  - 正式记忆区
+- `skills/`
+  - 可执行套路区
+- `features/`
+  - 仓库自身演进的 WorkItem 区
+
+## 从哪里开始
+
+如果你是第一次看这个仓库，建议按这个顺序读：
+
+1. `README.md`
+2. `index/registry.md`
+3. `spec/architecture.md`
+4. `spec/workitem-to-memory.md`
+5. `features/20260713-super-brain-bootstrap/`
+
+## 演进方向
+
+当前仓库还处在“先把最小闭环跑通”的阶段。接下来会逐步补：
+
+- `ai-ed-main` adapter
+- 示例 case / decision / skill
+- 更明确的 recall 规则
+- 轻量校验和自动化
+
 ## 适用场景
 
 适合：
