@@ -1,0 +1,23 @@
+{
+  "workItemId": "20260713-super-brain-bootstrap",
+  "phase": "draft",
+  "implementationStatus": "draft",
+  "currentStep": 4,
+  "stepStatus": {
+    "1": "passed",
+    "2": "passed",
+    "3": "passed",
+    "4": "in_progress"
+  },
+  "createdAt": "2026-07-13",
+  "updatedAt": "2026-07-13",
+  "owners": ["codex"],
+  "blockedOn": "user_confirmation",
+  "notes": {
+    "status": "repo skeleton created",
+    "nextFocus": "confirm naming, license, git init, and first adapter scope"
+  },
+  "evidence": {
+    "filesystem": "repository skeleton and bootstrap workitem created under /Users/xiaopengqin/super-brain"
+  }
+}

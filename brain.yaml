@@ -1,0 +1,27 @@
+brainId: super-brain
+schemaVersion: 0.1.0
+defaultEntry:
+  registry: index/registry.md
+  activeWorkItemsDir: features/
+memory:
+  roots:
+    - memory/knowledge
+    - memory/cases
+    - memory/decisions
+skills:
+  root: skills/
+workflow:
+  extractionSource:
+    - features/
+  approvalRequiredForPromotion: true
+loading:
+  alwaysRead:
+    - AGENTS.md
+    - index/registry.md
+  taskTriggered:
+    architecture:
+      - spec/architecture.md
+    extraction:
+      - spec/workitem-to-memory.md
+    governance:
+      - spec/governance.md

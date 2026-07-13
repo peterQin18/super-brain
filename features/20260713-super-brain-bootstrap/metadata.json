@@ -1,0 +1,69 @@
+{
+  "workItemId": "20260713-super-brain-bootstrap",
+  "schemaVersion": "1.1.0",
+  "lastIndexedAt": "2026-07-13",
+  "implementationStatus": "draft",
+  "title": "从 ai-ed-main 抽象 super-brain 独立仓库",
+  "deterministicTaskKind": "architecture",
+  "deterministicTaskLabels": [
+    "super-brain",
+    "bootstrap",
+    "abstraction",
+    "workitem",
+    "registry",
+    "memory"
+  ],
+  "classification": {
+    "businessType": ["agent_system", "team_memory"],
+    "businessDomain": ["knowledge_system", "reusable_framework"],
+    "techStack": ["markdown", "git", "repository_structure"],
+    "workType": ["architecture", "abstraction", "bootstrap"]
+  },
+  "searchIndex": {
+    "keywords": [
+      "super brain",
+      "team brain",
+      "workitem to memory",
+      "registry",
+      "agent memory"
+    ],
+    "primaryCodePaths": [
+      "AGENTS.md",
+      "brain.yaml",
+      "index/registry.md",
+      "spec/architecture.md",
+      "spec/workitem-to-memory.md",
+      "spec/governance.md"
+    ],
+    "affectedPaths": [
+      "AGENTS.md",
+      "brain.yaml",
+      "index/registry.md",
+      "spec/architecture.md",
+      "spec/workitem-to-memory.md",
+      "spec/governance.md",
+      "templates/IMPLEMENTATION_SUMMARY.md",
+      "features/20260713-super-brain-bootstrap/"
+    ]
+  },
+  "steps": {
+    "total": 4,
+    "current": 4,
+    "status": "in_progress",
+    "items": [
+      { "step": 1, "title": "建仓库最小骨架", "status": "passed" },
+      { "step": 2, "title": "定义核心抽象", "status": "passed" },
+      { "step": 3, "title": "建 bootstrap WorkItem", "status": "passed" },
+      { "step": 4, "title": "等待用户确认关键决策", "status": "in_progress" }
+    ]
+  },
+  "indexedArtifacts": {
+    "metadata": "metadata.json",
+    "index": "INDEX.md",
+    "plan": "plan.md",
+    "design": "DESIGN.md",
+    "acceptance": "ACCEPTANCE.md",
+    "state": "state.json",
+    "inputs": "inputs.json"
+  }
+}

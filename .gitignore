@@ -1,0 +1,10 @@
+.DS_Store
+
+# Editor
+.idea/
+.vscode/
+
+# OS / temp
+*.log
+*.tmp
+*.swp

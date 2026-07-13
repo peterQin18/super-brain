@@ -1,0 +1,55 @@
+{
+  "workItemId": "20260713-super-brain-bootstrap",
+  "updatedAt": "2026-07-13",
+  "indexRef": {
+    "metadata": "metadata.json",
+    "nav": "INDEX.md",
+    "plan": "plan.md",
+    "design": "DESIGN.md",
+    "acceptance": "ACCEPTANCE.md"
+  },
+  "sources": [
+    {
+      "type": "repository",
+      "path": "/Users/xiaopengqin/ai-ed-main/AGENTS.md",
+      "notes": "提供入口规则和四门禁基线"
+    },
+    {
+      "type": "repository",
+      "path": "/Users/xiaopengqin/ai-ed-main/spec/registry.md",
+      "notes": "提供 registry 机制与 trigger 组织方式"
+    },
+    {
+      "type": "repository",
+      "path": "/Users/xiaopengqin/ai-ed-main/spec/workitem-extraction.md",
+      "notes": "提供 WorkItem 到长期知识的抽取思路"
+    },
+    {
+      "type": "repository",
+      "path": "/Users/xiaopengqin/ai-ed-main/spec/engineering/agent-feedback-loop.md",
+      "notes": "提供反馈与自我进化方向"
+    }
+  ],
+  "openQuestions": [
+    {
+      "id": "Q1",
+      "question": "仓库最终名称是否固定为 super-brain？",
+      "resolution": null
+    },
+    {
+      "id": "Q2",
+      "question": "第一版是否直接初始化 git 并准备推 GitHub？",
+      "resolution": null
+    },
+    {
+      "id": "Q3",
+      "question": "LICENSE 用 MIT、Apache-2.0，还是先不放？",
+      "resolution": null
+    },
+    {
+      "id": "Q4",
+      "question": "第一版是否把 ai-ed-main adapter 一起放进来？",
+      "resolution": null
+    }
+  ]
+}
